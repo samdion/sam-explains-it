@@ -1,0 +1,9 @@
+# Video exercises
+
+Printable exercise sheets that go with the videos. Each PDF has the exercises from the video, extra questions, and worked solutions on separate pages.
+
+| Video | Exercise sheet | What's inside |
+|---|---|---|
+| Vector operations | [Open the PDF](vector-operations/vector_operations_exercises.pdf) | 24 exercises on addition, subtraction, scalar multiplication, the dot product and the cross product |
+
+To save or print a sheet, open it and use the download button.
