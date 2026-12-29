@@ -5,5 +5,6 @@ Printable exercise sheets that go with the videos. Each PDF has the exercises fr
 | Video | Exercise sheet | What's inside |
 |---|---|---|
 | Vector operations | [Open the PDF](vector-operations/vector_operations_exercises.pdf) | 24 exercises on addition, subtraction, scalar multiplication, the dot product and the cross product |
+| Matrix arithmetic | [Open the PDF](matrix-arithmetic/matrix_arithmetic_exercises.pdf) | 24 exercises on addition, subtraction, scalar multiplication and matrix multiplication |
 
 To save or print a sheet, open it and use the download button.
