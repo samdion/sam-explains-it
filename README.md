@@ -8,5 +8,6 @@ Printable exercise sheets that go with the videos. Each PDF has the exercises fr
 | Matrix arithmetic | [Open the PDF](matrix-arithmetic/matrix_arithmetic_exercises.pdf) | 24 exercises on addition, subtraction, scalar multiplication and matrix multiplication |
 | Square matrix operations | [Open the PDF](square-matrix-operations/square_matrix_exercises.pdf) | 24 exercises on the transpose, the trace, the determinant and the inverse |
 | Solving systems of equations | [Open the PDF](systems-of-equations/systems_of_equations_exercises.pdf) | 24 exercises on systems of equations, row operations, Gaussian elimination and the number of solutions |
+| Inside a neural network | [Open the PDF](neural-networks/neural_network_exercises.pdf) | 24 exercises on neurons, layers as matrices, ReLU, learning and gradient descent |
 
 To save or print a sheet, open it and use the download button.
