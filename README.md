@@ -11,5 +11,7 @@ Printable exercise sheets that go with the videos. Each PDF has the exercises fr
 | The inverse matrix and Cramer's rule | [Open the PDF](cramers-rule/cramers_rule_exercises.pdf) | 24 exercises on solving with the inverse, Cramer's rule and 3 × 3 determinants |
 | Logarithms and their laws | [Open the PDF](logarithms/logarithms_exercises.pdf) | 24 exercises on what a logarithm is, products and quotients, powers and change of base |
 | Inside a neural network | [Open the PDF](neural-networks/neural_network_exercises.pdf) | 24 exercises on neurons, layers as matrices, ReLU, learning and gradient descent |
+| How does ChatGPT know what to say next? | [Open the PDF](next-word/next_word_exercises.pdf) | 24 exercises on chances, tokens, attention and what costs tokens |
+| Your movie taste, turned into numbers | [Open the PDF](movie-taste/movie_taste_exercises.pdf) | 24 exercises on ratings, similarity, weighted guesses and matrix factorization |
 
 To save or print a sheet, open it and use the download button.
